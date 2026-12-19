@@ -4,20 +4,20 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>JB Valorisation Immobilière — Vendre entre particuliers en Savoie, Haute-Savoie et Isère</title>
-<meta name="description" content="Vendez votre bien entre particuliers : photos professionnelles, annonce optimisée, lavage des vitres et conseils de vente. Savoie, Haute-Savoie, Isère. Devis gratuit.">
+<meta name="description" content="Vendez votre bien entre particuliers : photos professionnelles, annonce optimisée, analyse du marché et conseils de vente. Savoie, Haute-Savoie, Isère. Devis gratuit.">
 <meta name="theme-color" content="#0a0a0a">
 <link rel="canonical" href="https://jbvalorisation-immo.fr/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="JB Valorisation Immobilière">
 <meta property="og:title" content="JB Valorisation Immobilière — Vendez votre bien entre particuliers">
-<meta property="og:description" content="Photos professionnelles, annonce optimisée, lavage des vitres et conseils : économisez des milliers d’euros de frais d’agence.">
+<meta property="og:description" content="Photos professionnelles, annonce optimisée, conseils sur le prix : économisez des milliers d’euros de frais d’agence.">
 <meta property="og:url" content="https://jbvalorisation-immo.fr/">
 <meta property="og:image" content="https://jbvalorisation-immo.fr/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230a0a0a'/%3E%3Cpath d='M10 36 32 16l22 20' fill='none' stroke='%23c9a84c' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M18 33v17h28V33' fill='none' stroke='%23c9a84c' stroke-width='4' stroke-linejoin='round'/%3E%3C/svg%3E">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"JB Valorisation Immobilière","url":"https://jbvalorisation-immo.fr/","email":"jb.valo.immo@gmail.com","telephone":"+33665540182","description":"Photos professionnelles, rédaction d’annonce, lavage des vitres et conseils pour vendre son bien entre particuliers.","address":{"@type":"PostalAddress","streetAddress":"120 Route de la Résistance","postalCode":"73800","addressLocality":"Coise-Saint-Jean-Pied-Gauthier","addressCountry":"FR"},"areaServed":["Savoie","Haute-Savoie","Isère"],"founder":{"@type":"Person","name":"Jordan Bozonnet"}}
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"JB Valorisation Immobilière","url":"https://jbvalorisation-immo.fr/","email":"jb.valo.immo@gmail.com","telephone":"+33665540182","description":"Photos professionnelles, rédaction d’annonce, analyse du marché et conseils pour vendre son bien entre particuliers.","address":{"@type":"PostalAddress","streetAddress":"120 Route de la Résistance","postalCode":"73800","addressLocality":"Coise-Saint-Jean-Pied-Gauthier","addressCountry":"FR"},"areaServed":["Savoie","Haute-Savoie","Isère"],"founder":{"@type":"Person","name":"Jordan Bozonnet"}}
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -243,6 +243,22 @@
     .call-fab { display: flex; }
     .legal-box { padding: 2.4rem 1.4rem; }
   }
+
+  .offer-card { display:grid; grid-template-columns:1.1fr 1fr; gap:0; border:0.5px solid rgba(201,168,76,0.3); border-top:2px solid var(--or); background:rgba(255,255,255,0.02); }
+  .offer-left { padding:2.8rem 2.5rem; border-right:0.5px solid rgba(201,168,76,0.15); display:flex; flex-direction:column; }
+  .offer-left .pack-features li { font-size:0.88rem; }
+  .offer-right { padding:2.8rem 2.5rem; display:flex; flex-direction:column; background:rgba(201,168,76,0.04); }
+  .offer-label { font-size:0.62rem; letter-spacing:0.28em; text-transform:uppercase; color:rgba(250,250,248,0.5); margin-bottom:1rem; }
+  .offer-options { display:grid; grid-template-columns:repeat(3,1fr); gap:0.6rem; margin-bottom:2rem; }
+  .offer-opt { padding:0.85rem 0.4rem; background:transparent; border:0.5px solid rgba(201,168,76,0.3); color:rgba(250,250,248,0.75); font-family:'Montserrat',sans-serif; font-size:0.72rem; letter-spacing:0.08em; cursor:pointer; transition:all .25s; }
+  .offer-opt:hover { border-color:var(--or); color:var(--or); }
+  .offer-opt.active { background:var(--or); border-color:var(--or); color:var(--noir); font-weight:600; }
+  .offer-from { font-size:0.65rem; letter-spacing:0.25em; text-transform:uppercase; color:rgba(250,250,248,0.5); }
+  .offer-price { font-family:'Cormorant Garamond',serif; font-size:3.4rem; font-weight:300; color:var(--or); line-height:1.1; margin:0.2rem 0 0.4rem; }
+  .offer-right .pack-price-note { margin-bottom:0; }
+  .offer-travel { font-size:0.74rem; line-height:1.7; color:rgba(250,250,248,0.55); margin-top:1.4rem; padding-left:0.9rem; border-left:1px solid rgba(201,168,76,0.5); }
+  .offer-right .pack-cta { margin-top:1.8rem; align-self:flex-start; }
+  @media (max-width:900px) { .offer-card { grid-template-columns:1fr; } .offer-left { border-right:none; border-bottom:0.5px solid rgba(201,168,76,0.15); } .offer-left,.offer-right { padding:2rem 1.4rem; } .offer-price { font-size:2.8rem; } }
 </style>
 </head>
 <body>
@@ -253,7 +269,7 @@
     <li><a href="#about">À propos</a></li>
     <li><a href="#whois">Qui suis-je</a></li>
     <li><a href="#services">Mes services</a></li>
-    <li><a href="#packs">Mes formules</a></li>
+    <li><a href="#packs">Ma formule</a></li>
     <li><a href="#gallery">Mes réalisations</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
@@ -265,7 +281,7 @@
   <a href="#about" onclick="closeMobileMenu()">À propos</a>
   <a href="#whois" onclick="closeMobileMenu()">Qui suis-je</a>
   <a href="#services" onclick="closeMobileMenu()">Mes services</a>
-  <a href="#packs" onclick="closeMobileMenu()">Mes formules</a>
+  <a href="#packs" onclick="closeMobileMenu()">Ma formule</a>
   <a href="#gallery" onclick="closeMobileMenu()">Mes réalisations</a>
   <a href="#contact" onclick="closeMobileMenu()">Contact</a>
 </div>
@@ -273,9 +289,9 @@
 <section class="hero">
 
   <h1>Vendez votre bien entre particuliers<br>grâce à une <em>aide professionnelle</em></h1>
-  <p>Photographie professionnelle, rédaction d'annonce optimisée, lavage des vitres et conseils stratégiques pour optimiser vos chances de vendre tout en économisant des frais d'agences élevés.</p>
+  <p>Photographie professionnelle, rédaction d'annonce optimisée, analyse du marché et conseils stratégiques pour optimiser vos chances de vendre tout en économisant des frais d'agences élevés.</p>
   <button class="hero-cta" onclick="document.getElementById('packs').scrollIntoView({behavior:'smooth'})">
-    <span>Découvrir mes formules</span>
+    <span>Découvrir ma formule</span>
     <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 7h10M8 3l4 4-4 4"/></svg>
   </button>
 </section>
@@ -283,30 +299,30 @@
 <section class="savings-band" id="economies">
   <div class="sb-inner">
     <div class="section-tag">Vos économies</div>
-    <h2 class="section-title">Près de <em>18&nbsp;000&nbsp;€</em> d’économies sur votre vente</h2>
+    <h2 class="section-title">Plus de <em>14&nbsp;000&nbsp;€</em> d’économies sur votre vente</h2>
     <div class="divider"></div>
     <div class="sb-grid">
       <div class="sb-card">
         <div class="sb-label">Commission d’une agence classique (5&nbsp;%)</div>
-        <div class="sb-num sb-old">≈ 18&nbsp;400&nbsp;€</div>
-        <div class="sb-sub">sur un appartement de 368&nbsp;000&nbsp;€</div>
+        <div class="sb-num sb-old">≈ 15&nbsp;000&nbsp;€</div>
+        <div class="sb-sub">sur un appartement de 300&nbsp;000&nbsp;€</div>
       </div>
       <div class="sb-op">−</div>
       <div class="sb-card">
-        <div class="sb-label">Avec JB Valorisation<br>(Formule Or)</div>
-        <div class="sb-num">449&nbsp;€</div>
-        <div class="sb-sub">à partir de 249&nbsp;€ selon la formule</div>
+        <div class="sb-label">Avec JB Valorisation<br>(appartement T3)</div>
+        <div class="sb-num">599&nbsp;€</div>
+        <div class="sb-sub">à partir de 399&nbsp;€ selon le type de bien</div>
       </div>
       <div class="sb-op">=</div>
       <div class="sb-card sb-win">
         <div class="sb-label">Votre économie estimée</div>
-        <div class="sb-num">≈ 18&nbsp;000&nbsp;€</div>
+        <div class="sb-num">≈ 14&nbsp;400&nbsp;€</div>
         <div class="sb-sub">dans votre poche, pas dans celle de l’agence</div>
       </div>
     </div>
-    <p class="sb-text">Vous gardez la main sur la vente et vous économisez les frais d’agence. Je mets à votre service ce qui fait vendre : <strong>des photos professionnelles</strong>, <strong>une annonce qui donne envie</strong>, <strong>des vitres impeccables</strong> et <strong>des conseils pour fixer le bon prix</strong>.</p>
-    <button class="hero-cta sb-cta" onclick="document.getElementById('packs').scrollIntoView({behavior:'smooth'})"><span>Voir mes formules</span><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 7h10M8 3l4 4-4 4"/></svg></button>
-    <p class="sb-note">Exemple indicatif : appartement de 70&nbsp;m² au prix moyen constaté en Savoie (≈&nbsp;368&nbsp;000&nbsp;€, source&nbsp;: calcunet.fr, 2026), commission d’agence de 5&nbsp;% à la charge du vendeur. Les honoraires d’agence varient d’une agence à l’autre (en moyenne de 3 à 8&nbsp;%) ; l’économie réelle dépend de votre bien et de la commission que vous auriez payée.</p>
+    <p class="sb-text">Vous gardez la main sur la vente et vous économisez les frais d’agence. Je mets à votre service ce qui fait vendre : <strong>des photos professionnelles</strong>, <strong>une annonce qui donne envie</strong>, <strong>une analyse du marché</strong> et <strong>des conseils pour fixer le bon prix</strong>.</p>
+    <button class="hero-cta sb-cta" onclick="document.getElementById('packs').scrollIntoView({behavior:'smooth'})"><span>Voir ma formule</span><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 7h10M8 3l4 4-4 4"/></svg></button>
+    <p class="sb-note">Exemple indicatif : appartement T3 vendu environ 300&nbsp;000&nbsp;€ (ordre de grandeur courant dans la région), commission d’agence de 5&nbsp;% à la charge du vendeur. Les honoraires d’agence varient d’une agence à l’autre (en moyenne de 3 à 8&nbsp;%) ; l’économie réelle dépend de votre bien et de la commission que vous auriez payée.</p>
   </div>
 </section>
 
@@ -317,12 +333,12 @@
       <h2 class="section-title">Une expertise au service de <em>votre projet</em></h2>
       <div class="divider"></div>
       <p>JB Valorisation Immobilière accompagne les propriétaires dans la mise en vente de leurs biens avec une approche haut de gamme et personnalisée, principalement en Savoie, Haute-Savoie et Isère.</p>
-      <p>De la prise de photos professionnelles au lavage des vitres, en passant par la rédaction de l'annonce et sa publication sur les portails immobiliers, je prends en charge chaque étape pour maximiser l'attractivité de votre bien et optimiser vos chances de vente.</p>
+      <p>De la prise de photos professionnelles à la rédaction de l'annonce et sa publication sur les portails immobiliers, en passant par l'analyse du marché et les conseils sur le prix, je prends en charge chaque étape pour maximiser l'attractivité de votre bien et optimiser vos chances de vente.</p>
       <p>Mon engagement : offrir un service d'excellence, rigoureux et attentionné, pour que votre bien se distingue sur le marché.</p>
     </div>
     <div class="about-stats">
-      <div class="stat-card"><div class="stat-num">4</div><div class="stat-label">Formules disponibles</div></div>
-      <div class="stat-card"><div class="stat-num">✦</div><div class="stat-label">Prestation sur mesure</div></div>
+      <div class="stat-card"><div class="stat-num">1</div><div class="stat-label">Formule complète, tout compris</div></div>
+      <div class="stat-card"><div class="stat-num">✦</div><div class="stat-label">Maisons : devis sur mesure</div></div>
     </div>
   </div>
 </section>
@@ -339,10 +355,10 @@
       </div>
       <h2 class="section-title">Bonjour, je suis <em>Jordan Bozonnet</em></h2>
       <div class="divider"></div>
-      <p>J'ai 30 ans et je me suis forgé un profil atypique, au croisement de plusieurs univers qui se révèlent aujourd'hui complémentaires pour vous accompagner dans votre projet de vente.</p>
+      <p>J'ai 31 ans et je me suis forgé un profil atypique, au croisement de plusieurs univers qui se révèlent aujourd'hui complémentaires pour vous accompagner dans votre projet de vente.</p>
       <p>J'ai eu l'opportunité d'exercer en tant qu'<strong>agent immobilier sur l'île de Koh Phangan, en Thaïlande</strong>, une expérience internationale qui m'a permis de comprendre les enjeux de la valorisation d'un bien et les attentes des acheteurs.</p>
       <p>Formé au <strong>journalisme</strong>, je maîtrise l'art de la rédaction : chaque annonce que je rédige est travaillée pour être percutante, claire et optimisée afin de toucher les bons acheteurs.</p>
-      <p>Je travaille également depuis plusieurs années dans l'<strong>entreprise familiale de propreté</strong> — une expertise du terrain qui garantit des vitres impeccables pour des photos lumineuses et des visites réussies.</p>
+      <p>Je travaille également depuis plusieurs années dans l'<strong>entreprise familiale de propreté</strong> — un sens du détail et de la présentation que je mets au service de chaque bien.</p>
       <div class="whois-tags">
         <span class="whois-tag">Agent immobilier</span>
         <span class="whois-tag">Journaliste</span>
@@ -373,21 +389,21 @@
       </div>
       <div class="service-card">
         <div class="service-num">02</div>
-        <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/></svg></div>
-        <div class="service-name">Rédaction &amp; publication d'annonce</div>
-        <div class="service-desc">Une description percutante et optimisée pour les différents portails immobiliers.</div>
+        <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M6 17v-5M11 17V7M16 17v-8M21 17v-3"/></svg></div>
+        <div class="service-name">Analyse du marché &amp; prix</div>
+        <div class="service-desc">Une étude des biens comparables près de chez vous pour fixer le juste prix, ni trop haut ni trop bas.</div>
       </div>
       <div class="service-card">
         <div class="service-num">03</div>
-        <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M4 4h16v4H4zM4 14h16v4H4z"/><path d="M8 4v16M16 4v16" stroke-dasharray="2 2"/></svg></div>
-        <div class="service-name">Lavage des vitres</div>
-        <div class="service-desc">Des vitres impeccables pour des photos lumineuses et des visites qui font la différence. Un détail qui valorise immédiatement votre bien.</div>
+        <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/></svg></div>
+        <div class="service-name">Rédaction &amp; publication d'annonce</div>
+        <div class="service-desc">Une description percutante et optimisée pour les différents portails immobiliers, avec un accompagnement jusqu'à la mise en ligne.</div>
       </div>
       <div class="service-card">
         <div class="service-num">04</div>
-        <div class="service-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg></div>
-        <div class="service-name">Conseils pour la vente</div>
-        <div class="service-desc">Analyse du marché local pour fixer le juste prix, conseils de présentation pour valoriser votre bien et vous préparer sereinement aux visites.</div>
+        <div class="service-icon"><svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="1"/><path d="M9 4h6v3H9zM8.5 12h7M8.5 16h5"/></svg></div>
+        <div class="service-name">Guide de visite</div>
+        <div class="service-desc">Des conseils concrets pour présenter votre bien, préparer les visites et répondre sereinement aux acheteurs.</div>
       </div>
     </div>
   </div>
@@ -409,12 +425,12 @@
       <div class="process-step">
         <div class="process-num">02</div>
         <div class="process-title">J’interviens</div>
-        <div class="process-desc">Sur place : lavage des vitres (selon la formule), puis photos professionnelles qui mettent votre bien en valeur.</div>
+        <div class="process-desc">Je viens sur place réaliser les photos professionnelles qui mettent votre bien en valeur.</div>
       </div>
       <div class="process-step">
         <div class="process-num">03</div>
         <div class="process-title">Votre annonce est en ligne</div>
-        <div class="process-desc">Je rédige une annonce optimisée et vous accompagne jusqu’à sa publication. Vous menez ensuite votre vente, avec mes conseils sur le prix et les visites (Formule Or).</div>
+        <div class="process-desc">Je rédige une annonce optimisée et vous accompagne jusqu’à sa publication. Vous menez ensuite votre vente, avec mes conseils sur le prix et mon guide de visite.</div>
       </div>
     </div>
   </div>
@@ -423,66 +439,41 @@
 <section class="packs" id="packs">
   <div class="packs-inner">
     <div class="packs-header">
-      <div class="section-tag">Mes formules</div>
-      <h2 class="section-title">Choisissez votre <em>formule</em></h2>
+      <div class="section-tag">Ma formule</div>
+      <h2 class="section-title">Une formule <em>complète</em>, tout compris</h2>
       <div class="divider"></div>
     </div>
-    <p class="packs-note">Tarifs de base ajustés selon le type et la taille du bien — devis gratuit sur demande.</p>
-    <div class="packs-grid">
-      <div class="pack-card card-bronze">
-        <span class="pack-badge badge-bronze">Formule Bronze</span>
-        <div class="pack-name">Formule Bronze</div>
-        <div class="pack-price">À partir de 249 €</div>
-        <div class="pack-price-note">Tarif ajusté selon le type de bien</div>
+    <p class="packs-note">Un tarif qui dépend simplement du type de bien. Devis gratuit et sans engagement.</p>
+    <div class="offer-card">
+      <div class="offer-left">
+        <span class="pack-badge badge-or">Formule complète</span>
+        <div class="pack-name">Vendez en toute confiance</div>
         <div class="pack-divider"></div>
         <ul class="pack-features">
           <li>Photos professionnelles du bien</li>
+          <li>Analyse de marché &amp; conseils sur le prix de vente</li>
           <li>Rédaction d'une annonce optimisée pour les portails immobiliers</li>
           <li>Accompagnement jusqu'à la publication de l'annonce</li>
-        </ul>
-        <a href="#contact" class="pack-cta">Demander un devis</a>
-      </div>
-      <div class="pack-card card-argent">
-        <span class="pack-badge badge-argent">Formule Argent</span>
-        <div class="pack-name">Formule Argent</div>
-        <div class="pack-price">À partir de 349 €</div>
-        <div class="pack-price-note">Tarif ajusté selon le type de bien</div>
-        <div class="pack-divider"></div>
-        <ul class="pack-features">
-          <li class="inherited">Photos professionnelles</li>
-          <li class="inherited">Rédaction d'annonce optimisée</li>
-          <li class="inherited">Accompagnement jusqu'à la publication</li>
-          <li>Lavage des vitres accessibles</li>
-        </ul>
-        <a href="#contact" class="pack-cta">Demander un devis</a>
-      </div>
-      <div class="pack-card card-or">
-        <span class="pack-badge badge-or">Formule Or</span>
-        <div class="pack-name">Formule Or</div>
-        <div class="pack-price">À partir de 449 €</div>
-        <div class="pack-price-note">Tarif ajusté selon le type de bien</div>
-        <div class="pack-divider"></div>
-        <ul class="pack-features">
-          <li class="inherited">Photos professionnelles</li>
-          <li class="inherited">Rédaction d'annonce optimisée</li>
-          <li class="inherited">Accompagnement jusqu'à la publication</li>
-          <li class="inherited">Lavage des vitres accessibles</li>
-          <li>Analyse de marché &amp; conseils sur le prix de vente</li>
           <li>Guide de visite — comment présenter votre bien</li>
         </ul>
-        <a href="#contact" class="pack-cta">Demander un devis</a>
       </div>
-      <div class="pack-card card-mesure">
-        <span class="pack-badge badge-mesure">Sur Mesure</span>
-        <div class="pack-name">Formule Sur Mesure</div>
-        <div class="pack-price">Sur devis</div>
-        <div class="pack-price-note">Entièrement personnalisé selon vos besoins</div>
-        <div class="pack-divider"></div>
-        <ul class="pack-features">
-          <li class="inherited">Tout le Formule Or inclus</li>
-          <li>Toute prestation additionnelle selon vos besoins</li>
-        </ul>
-        <a href="#contact" class="pack-cta">Demander un devis</a>
+      <div class="offer-right">
+        <div class="offer-label">Choisissez votre type de bien</div>
+        <div class="offer-options" role="radiogroup" aria-label="Type de bien">
+          <button type="button" class="offer-opt active" data-bien="Studio / T1" data-price="399">Studio / T1</button>
+          <button type="button" class="offer-opt" data-bien="T2" data-price="499">T2</button>
+          <button type="button" class="offer-opt" data-bien="T3" data-price="599">T3</button>
+          <button type="button" class="offer-opt" data-bien="T4" data-price="699">T4</button>
+          <button type="button" class="offer-opt" data-bien="T5 et plus" data-price="799">T5 et plus</button>
+          <button type="button" class="offer-opt" data-bien="Maison" data-price="">Maison</button>
+        </div>
+        <div class="offer-price-wrap" aria-live="polite">
+          <div class="offer-from" id="offerFrom">À partir de</div>
+          <div class="offer-price" id="offerPrice">399&nbsp;€</div>
+        </div>
+        <div class="pack-price-note" id="offerNote">Prix indicatif pour un Studio / T1, confirmé sur devis</div>
+        <div class="offer-travel">Déplacement inclus dans un rayon de 30&nbsp;km autour de Coise-Saint-Jean-Pied-Gauthier. Au-delà, un forfait simple, annoncé d’avance sur votre devis.</div>
+        <a href="#contact" class="pack-cta" id="offerCta">Demander un devis</a>
       </div>
     </div>
   </div>
@@ -534,14 +525,15 @@
       <div class="form-group"><label>Adresse email</label><input type="email" name="email" placeholder="votre@email.fr" required></div>
       <div class="form-group"><label>Téléphone</label><input type="tel" name="telephone" placeholder="+33 6 00 00 00 00"></div>
       <div class="form-group">
-        <label>Pack souhaité</label>
-        <select name="pack">
-          <option value="">Sélectionner une formule</option>
-          <option>Formule Bronze — à partir de 249 €</option>
-          <option>Formule Argent — à partir de 349 €</option>
-          <option>Formule Or — à partir de 449 €</option>
-          <option>Formule Sur Mesure — sur devis</option>
-          <option>Je ne sais pas encore</option>
+        <label>Type de bien</label>
+        <select name="type_de_bien" id="bienSelect">
+          <option value="">Sélectionner un type de bien</option>
+          <option value="Studio / T1">Studio / T1 — à partir de 399 €</option>
+          <option value="T2">T2 — à partir de 499 €</option>
+          <option value="T3">T3 — à partir de 599 €</option>
+          <option value="T4">T4 — à partir de 699 €</option>
+          <option value="T5 et plus">T5 et plus — à partir de 799 €</option>
+          <option value="Maison">Maison — sur devis</option>
         </select>
       </div>
       <div class="form-group"><label>Message</label><textarea name="message" placeholder="Décrivez votre bien et votre projet..."></textarea></div>
@@ -596,7 +588,7 @@
     <p>Les textes, photographies, logo et éléments graphiques de ce site sont la propriété de JB Valorisation Immobilière. Toute reproduction sans autorisation écrite est interdite.</p>
 
     <h3>Données personnelles</h3>
-    <p>Le formulaire de contact collecte votre nom, votre adresse e-mail, votre numéro de téléphone, la formule souhaitée et votre message. Ces données sont utilisées uniquement pour répondre à votre demande de devis et assurer le suivi de la prestation.</p>
+    <p>Le formulaire de contact collecte votre nom, votre adresse e-mail, votre numéro de téléphone, le type de bien et votre message. Ces données sont utilisées uniquement pour répondre à votre demande de devis et assurer le suivi de la prestation.</p>
     <ul>
       <li>Responsable du traitement : Jordan Bozonnet (coordonnées ci-dessus).</li>
       <li>Destinataire : Jordan Bozonnet. Le formulaire est transmis par e-mail via le prestataire Formspree (États-Unis).</li>
@@ -710,6 +702,19 @@ function openLegal(){ document.getElementById('legalModal').classList.add('open'
 function closeLegal(){ document.getElementById('legalModal').classList.remove('open'); document.body.style.overflow=''; }
 document.getElementById('legalModal').addEventListener('click', function(e){ if(e.target===this) closeLegal(); });
 document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeLegal(); });
+
+(function(){
+  var opts=document.querySelectorAll('.offer-opt');
+  var priceEl=document.getElementById('offerPrice'),fromEl=document.getElementById('offerFrom'),noteEl=document.getElementById('offerNote'),sel=document.getElementById('bienSelect');
+  function pick(btn){
+    opts.forEach(function(o){o.classList.toggle('active',o===btn);});
+    var bien=btn.getAttribute('data-bien'),pr=btn.getAttribute('data-price');
+    if(pr){priceEl.innerHTML=pr+'&nbsp;€';fromEl.style.visibility='visible';noteEl.textContent='Prix indicatif pour un '+bien+', confirmé sur devis';}
+    else{priceEl.textContent='Sur devis';fromEl.style.visibility='hidden';noteEl.textContent='Chaque maison est différente : je vous établis un devis personnalisé et gratuit';}
+    if(sel){sel.value=bien;}
+  }
+  opts.forEach(function(o){o.addEventListener('click',function(){pick(o);});});
+})();
 </script>
 </body>
 </html>
